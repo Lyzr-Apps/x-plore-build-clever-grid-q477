@@ -1,0 +1,64 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "matchmaker_agent",
+        "type": "Agent",
+        "label": "X-plore Matchmaker",
+        "nodeCategory": "agent",
+        "agent_id": "69a366dabaa6e1c48dc21f92"
+      },
+      {
+        "id": "icebreaker_agent",
+        "type": "Agent",
+        "label": "X-plore Icebreaker",
+        "nodeCategory": "agent",
+        "agent_id": "69a366dabaa6e1c48dc21f94"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Results",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {"source": "input_node", "target": "matchmaker_agent"},
+      {"source": "input_node", "target": "icebreaker_agent"},
+      {"source": "matchmaker_agent", "target": "output_node"},
+      {"source": "icebreaker_agent", "target": "output_node"}
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "69a366dabaa6e1c48dc21f92",
+      "name": "X-plore Matchmaker",
+      "description": "AI-powered personality matchmaker that analyzes user vibes, interests, and energy to suggest creative compatibility insights and fun discovery prompts",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "agent_type": "json",
+      "capabilities": ["text"],
+      "node_id": "matchmaker_agent"
+    },
+    {
+      "agent_id": "69a366dabaa6e1c48dc21f94",
+      "name": "X-plore Icebreaker",
+      "description": "Creative icebreaker and conversation catalyst that generates fun, unique ways to start conversations and build connections beyond boring hey messages",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.85,
+      "top_p": 0.95,
+      "agent_type": "json",
+      "capabilities": ["text"],
+      "node_id": "icebreaker_agent"
+    }
+  ]
+}

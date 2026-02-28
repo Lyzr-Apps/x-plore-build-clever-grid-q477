@@ -1,0 +1,61 @@
+{
+  "agent_id": "69a366dabaa6e1c48dc21f92",
+  "agent_name": "X-plore Matchmaker",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "vibe_profile": {
+      "type": "object",
+      "properties": {
+        "title": {"type": "string"},
+        "emoji_aura": {"type": "string"},
+        "description": {"type": "string"},
+        "energy_level": {"type": "string"},
+        "spirit_animal": {"type": "string"}
+      },
+      "required": ["title", "emoji_aura", "description", "energy_level", "spirit_animal"]
+    },
+    "match_types": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {"type": "string"},
+          "compatibility": {"type": "number"},
+          "why": {"type": "string"},
+          "spark_factor": {"type": "string"}
+        },
+        "required": ["name", "compatibility", "why", "spark_factor"]
+      }
+    },
+    "discovery_prompt": {
+      "type": "object",
+      "properties": {
+        "question": {"type": "string"},
+        "category": {"type": "string"},
+        "fun_factor": {"type": "number"}
+      },
+      "required": ["question", "category", "fun_factor"]
+    },
+    "date_spark": {
+      "type": "object",
+      "properties": {
+        "idea": {"type": "string"},
+        "vibe": {"type": "string"},
+        "adventure_level": {"type": "string"},
+        "best_for": {"type": "string"}
+      },
+      "required": ["idea", "vibe", "adventure_level", "best_for"]
+    },
+    "expression_energy": {
+      "type": "object",
+      "properties": {
+        "score": {"type": "number"},
+        "label": {"type": "string"},
+        "boost_tip": {"type": "string"}
+      },
+      "required": ["score", "label", "boost_tip"]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "agent_id": "69a366dabaa6e1c48dc21f94",
+  "agent_name": "X-plore Icebreaker",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "icebreakers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "message": {"type": "string"},
+          "tone": {"type": "string"},
+          "best_for": {"type": "string"},
+          "boldness_level": {"type": "number"}
+        },
+        "required": ["message", "tone", "best_for", "boldness_level"]
+      }
+    },
+    "connection_challenge": {
+      "type": "object",
+      "properties": {
+        "name": {"type": "string"},
+        "rules": {"type": "string"},
+        "fun_factor": {"type": "number"},
+        "time_needed": {"type": "string"}
+      },
+      "required": ["name", "rules", "fun_factor", "time_needed"]
+    },
+    "vibe_check": {
+      "type": "object",
+      "properties": {
+        "question": {"type": "string"},
+        "what_it_reveals": {"type": "string"},
+        "depth_level": {"type": "string"}
+      },
+      "required": ["question", "what_it_reveals", "depth_level"]
+    },
+    "would_you_rather": {
+      "type": "object",
+      "properties": {
+        "option_a": {"type": "string"},
+        "option_b": {"type": "string"},
+        "what_it_says": {"type": "string"}
+      },
+      "required": ["option_a", "option_b", "what_it_says"]
+    },
+    "expression_prompt": {
+      "type": "object",
+      "properties": {
+        "prompt": {"type": "string"},
+        "type": {"type": "string"},
+        "creativity_level": {"type": "number"}
+      },
+      "required": ["prompt", "type", "creativity_level"]
+    }
+  }
+}

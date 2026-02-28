@@ -1,0 +1,29 @@
+{
+  "agent_ids": [
+    "69a366dabaa6e1c48dc21f92",
+    "69a366dabaa6e1c48dc21f94"
+  ],
+  "agents": {
+    "matchmaker": {
+      "agent_id": "69a366dabaa6e1c48dc21f92",
+      "name": "X-plore Matchmaker",
+      "node_id": "matchmaker_agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "agent_type": "json",
+      "capabilities": ["text"]
+    },
+    "icebreaker": {
+      "agent_id": "69a366dabaa6e1c48dc21f94",
+      "name": "X-plore Icebreaker",
+      "node_id": "icebreaker_agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "agent_type": "json",
+      "capabilities": ["text"]
+    }
+  },
+  "rag_ids": [],
+  "schedule_ids": [],
+  "status": "complete"
+}
